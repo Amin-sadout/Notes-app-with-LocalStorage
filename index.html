@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mini Notes App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>Notes App WITH LOCAL STORAGE!!</h1>
+    <p class="subtitle">LOCAL STOOOORAAGE.</p>
+
+    <div class="form-box">
+      <input
+        type="text"
+        id="noteInput"
+        placeholder="Write a note..."
+      />
+      <button id="addBtn">Add Note</button>
+    </div>
+
+    <p id="message" class="message"></p>
+
+    <div class="info-box">
+      <p>Total Notes: <span id="totalNotes">0</span></p>
+    </div>
+
+    <ul id="notesList" class="notes-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
