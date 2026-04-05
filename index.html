@@ -18,6 +18,7 @@
         placeholder="Write a note..."
       />
       <button id="addBtn">Add Note</button>
+      <button id="cancelBtn" class="hidden">Cancel</button>
     </div>
 
     <p id="message" class="message"></p>
@@ -25,9 +26,11 @@
     <div class="info-box">
       <p>Total Notes: <span id="totalNotes">0</span></p>
     </div>
-
+     <input type="text" name="searchInput" id="searchInput">
     <ul id="notesList" class="notes-list"></ul>
   </div>
+
+  <button id="themeBtn">Toggle Dark Mode</button>
 
   <script src="script.js"></script>
 </body>
